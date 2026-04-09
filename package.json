@@ -1,0 +1,10 @@
+{
+  "name": "11portfolio",
+  "private": true,
+  "scripts": {
+    "build:css": "sass scss/styles.scss css/styles.css --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.85.0"
+  }
+}

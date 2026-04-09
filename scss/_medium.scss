@@ -1,0 +1,46 @@
+// MEDIUM: sticky horizontal bar with text links
+.site-nav {
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: $space-sm $space-md;
+
+  &__list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: none;
+    gap: $space-xs;
+  }
+
+  &__link {
+    flex-direction: row;
+    gap: $space-sm;
+    padding: $space-sm $space-md;
+    min-height: 44px;
+    font-size: $fs-body;
+  }
+
+  &__icon {
+    display: none;
+  }
+
+  &__text {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+    border: 0;
+  }
+}
+
+.section {
+  scroll-margin-top: 4rem;
+}
+
+.card-grid {
+  grid-template-columns: repeat(2, 1fr);
+}
