@@ -287,6 +287,14 @@ body {
   background-color: rgba(15, 118, 110, 0.12);
   color: #0d9488;
 }
+.site-nav__link.is-active, .site-nav__link[aria-current=page] {
+  background-color: #0f766e;
+  color: #fff;
+}
+.site-nav__link.is-active:hover, .site-nav__link[aria-current=page]:hover {
+  background-color: #0d9488;
+  color: #fff;
+}
 .site-nav__icon {
   width: 1.5rem;
   height: 1.5rem;
@@ -518,6 +526,24 @@ main {
   color: #334155;
   background-color: #f8f6f2;
   border-top: 1px solid #c5cbc0;
+}
+
+.about__copy img {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 1rem;
+  border-radius: 12px;
+}
+
+.card img {
+  width: 150px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 1rem;
+  border-radius: 12px;
 }
 
 @media screen and (min-width: 768px) {

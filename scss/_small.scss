@@ -112,6 +112,18 @@ body {
       background-color: rgba($color-accent, 0.12);
       color: $color-accent-hover;
     }
+
+    &.is-active,
+    &[aria-current="page"] {
+      background-color: $color-accent;
+      color: #fff;
+    }
+
+    &.is-active:hover,
+    &[aria-current="page"]:hover {
+      background-color: $color-accent-hover;
+      color: #fff;
+    }
   }
 
   &__icon {
@@ -378,3 +390,24 @@ main {
   background-color: $color-bg-light;
   border-top: 1px solid $color-nav-border;
 }
+
+//about page// 
+.about__copy img {
+  width: 220px;      // or whatever size you want
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 1rem;
+  border-radius: 12px;
+}
+
+// my work page// 
+.card img {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-top: 1rem;
+  border-radius: 12px;
+}
+
